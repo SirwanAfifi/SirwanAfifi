@@ -16,15 +16,18 @@ I'm Sirwan Afifi, A senior software developer, Skilled in developing Web Applica
 ## Recent blog posts - dev.to
 | Link | Published At |
 | --- | --- |
-| [ts-faker - Generating fake data using TypeScript interfaces](https://dev.to/sirwanafifi/ts-faker-generating-fake-data-using-typescript-interfaces-2em2) | 29/07/21 |
-| [React Tree View using TailwindCSS/TypeScript/Storybook/Context API](https://dev.to/sirwanafifi/react-tree-view-using-tailwindcss-typescript-storybook-context-api-11i9) | 20/01/21 |
-| [Text processing with awk](https://dev.to/sirwanafifi/text-processing-with-awk-4jic) | 16/01/21 |
+| [I Vibe Coded a Motorcycle Racing Game with GPT-6 Astra Ultra](https://dev.to/sirwanafifi/i-vibe-coded-a-motorcycle-racing-game-with-gpt-6-astra-ultra-3bf5) | 25/11/26 |
+| [Grok Bot Can Now Find and Link Notes in Obsidian](https://dev.to/sirwanafifi/grok-bot-can-now-find-and-link-notes-in-obsidian-146b) | 25/11/26 |
+| [I Built a Grok Bot That Rewards Workouts With Pizza](https://dev.to/sirwanafifi/i-built-a-grok-bot-that-rewards-workouts-with-pizza-1m49) | 25/11/26 |
 
 ##
 
 ## Today's Activity
 
 <img src="./assets/step.svg" width="400px">
+
+
+
 
 
 
