@@ -16,15 +16,18 @@ I'm Sirwan Afifi, A senior software developer, Skilled in developing Web Applica
 ## Recent blog posts - dev.to
 | Link | Published At |
 | --- | --- |
+| [Can Grok Bot run a business? Following a £34 booking through a team of AI agents](https://dev.to/sirwanafifi/can-grok-bot-run-a-business-following-a-ps34-booking-through-a-team-of-ai-agents-k2p) | 05/12/26 |
 | [I Vibe Coded a Motorcycle Racing Game with GPT-6 Astra Ultra](https://dev.to/sirwanafifi/i-vibe-coded-a-motorcycle-racing-game-with-gpt-6-astra-ultra-3bf5) | 25/11/26 |
 | [Grok Bot Can Now Find and Link Notes in Obsidian](https://dev.to/sirwanafifi/grok-bot-can-now-find-and-link-notes-in-obsidian-146b) | 25/11/26 |
-| [I Built a Grok Bot That Rewards Workouts With Pizza](https://dev.to/sirwanafifi/i-built-a-grok-bot-that-rewards-workouts-with-pizza-1m49) | 25/11/26 |
 
 ##
 
 ## Today's Activity
 
 <img src="./assets/step.svg" width="400px">
+
+
+
 
 
 
